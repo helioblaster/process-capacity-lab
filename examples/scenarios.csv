@@ -1,0 +1,5 @@
+scenario,cases,sla_min,sla_met,sla_pct,mean_lead_min,p95_lead_min,mean_review_wait_min,mean_analysis_wait_min,bottleneck,horizon_min,staff_minutes,cost_brl
+baseline,18,45,3,16.67,107.44,182,13.22,76.39,analysis,239,478,239.00
+review_plus_one,18,45,3,16.67,107.22,182,0.39,89.0,analysis,239,717,358.50
+analysis_plus_one,18,45,7,38.89,48.28,69,13.22,17.22,analysis,126,378,189.00
+both_plus_one,18,45,7,38.89,46.56,67,0.39,28.33,analysis,124,496,248.00

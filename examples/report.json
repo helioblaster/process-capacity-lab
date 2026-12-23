@@ -1,0 +1,69 @@
+{
+  "data": "synthetic",
+  "assumptions": {
+    "rate_brl_per_staff_hour": 30,
+    "staffed_window": "0 through last completion per scenario"
+  },
+  "scenarios": [
+    {
+      "scenario": "baseline",
+      "cases": 18,
+      "sla_min": 45,
+      "sla_met": 3,
+      "sla_pct": 16.67,
+      "mean_lead_min": 107.44,
+      "p95_lead_min": 182,
+      "mean_review_wait_min": 13.22,
+      "mean_analysis_wait_min": 76.39,
+      "bottleneck": "analysis",
+      "horizon_min": 239,
+      "staff_minutes": 478,
+      "cost_brl": "239.00"
+    },
+    {
+      "scenario": "review_plus_one",
+      "cases": 18,
+      "sla_min": 45,
+      "sla_met": 3,
+      "sla_pct": 16.67,
+      "mean_lead_min": 107.22,
+      "p95_lead_min": 182,
+      "mean_review_wait_min": 0.39,
+      "mean_analysis_wait_min": 89.0,
+      "bottleneck": "analysis",
+      "horizon_min": 239,
+      "staff_minutes": 717,
+      "cost_brl": "358.50"
+    },
+    {
+      "scenario": "analysis_plus_one",
+      "cases": 18,
+      "sla_min": 45,
+      "sla_met": 7,
+      "sla_pct": 38.89,
+      "mean_lead_min": 48.28,
+      "p95_lead_min": 69,
+      "mean_review_wait_min": 13.22,
+      "mean_analysis_wait_min": 17.22,
+      "bottleneck": "analysis",
+      "horizon_min": 126,
+      "staff_minutes": 378,
+      "cost_brl": "189.00"
+    },
+    {
+      "scenario": "both_plus_one",
+      "cases": 18,
+      "sla_min": 45,
+      "sla_met": 7,
+      "sla_pct": 38.89,
+      "mean_lead_min": 46.56,
+      "p95_lead_min": 67,
+      "mean_review_wait_min": 0.39,
+      "mean_analysis_wait_min": 28.33,
+      "bottleneck": "analysis",
+      "horizon_min": 124,
+      "staff_minutes": 496,
+      "cost_brl": "248.00"
+    }
+  ]
+}
